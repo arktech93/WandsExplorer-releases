@@ -1,21 +1,31 @@
-MIT License
+WandsExplorer 利用規約
+Copyright (c) 2026 arktech93. All rights reserved.
 
-Copyright (c) 2026 arktech93
+1. 利用
+個人・法人、営利・非営利を問わず、WandsExplorer を無料で利用できます。
+利用に必要なインストールおよびバックアップのための複製を認めます。
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. 著作権とソースコード
+WandsExplorer 本体と付属文書の著作権は arktech93 に帰属します。
+ソースコードは公開しません。本規約は、本体の改変、派生物の作成、
+販売、サブライセンスを許諾するものではありません。
+法令により認められる行為を制限するものではありません。
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+3. 再配布
+公式の配布ページへのリンクによる紹介を推奨します。
+無償で、配布物を改変せず、本規約および同梱ソフトウェアのライセンス
+表示を保持する場合に限り、実行ファイルを再配布できます。
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+4. 無保証
+本ソフトウェアは現状のまま提供します。動作、正確性、特定の目的への
+適合性を保証しません。適用法令で認められる範囲で、著作権者は本ソフト
+ウェアの利用または利用不能によって生じた損害について責任を負いません。
+
+5. 同梱ソフトウェア
+同梱する第三者のソフトウェアには、それぞれのライセンスが適用されます。
+THIRD-PARTY-NOTICES.txt を参照してください。本規約は、それらの
+ライセンスに基づく権利を制限しません。
+
+6. 適用範囲
+本規約は、この規約を同梱した版に適用します。過去に別のライセンスで
+提供された版のライセンス条件を変更するものではありません。
